@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 97%;
+  --foreground: 220 25% 10%;
+  --surface: 0 0% 100%;
+  --surface-muted: 220 14% 96%;
+  --accent: 262 83% 58%;
+  --border: 220 13% 91%;
+}
+
+.dark {
+  --background: 220 20% 8%;
+  --foreground: 220 10% 98%;
+  --surface: 220 18% 12%;
+  --surface-muted: 220 16% 16%;
+  --accent: 263 70% 65%;
+  --border: 220 14% 22%;
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+}
